@@ -1,4 +1,4 @@
-# 🚀 HIMATI POLHAS - Web Portal & Admin System
+# HIMATI POLHAS - Web Portal & Admin System
 
 Official Web Portal & Management System untuk **Himpunan Mahasiswa Teknik Informatika (HIMATI)** Politeknik Hasnur.
 
@@ -9,9 +9,9 @@ Official Web Portal & Management System untuk **Himpunan Mahasiswa Teknik Inform
 
 ---
 
-## 📌 Fitur Utama
+## Fitur Utama
 
-### 🌐 Public Portal (Mahasiswa & Umum)
+### Public Portal (Mahasiswa & Umum)
 - **Beranda (Homepage)**: Informasi umum kabinet, visi-misi, serta highlight proker & berita.
 - **Berita & Artikel**: Portal berita seputar kegiatan HIMATI dan dunia IT.
 - **Program Kerja (Proker)**: Daftar & status program kerja organisasi.
@@ -21,7 +21,7 @@ Official Web Portal & Management System untuk **Himpunan Mahasiswa Teknik Inform
 - **E-Voting**: Sistem pemungutan suara elektronik untuk pemilihan ketua himpunan/paslon.
 - **Pendaftaran Anggota**: Form pendaftaran online untuk calon pengurus/anggota baru.
 
-### 🛡️ Admin Dashboard (`/admin`)
+### Admin Dashboard (`/admin`)
 - **Manajemen Berita**: Tambah, edit, hapus artikel & berita.
 - **Manajemen Proker & Divisi**: Kelola daftar proker dan struktur divisi.
 - **Manajemen Dosen & Struktur**: Update daftar dosen dan struktur kepengurusan.
@@ -32,7 +32,7 @@ Official Web Portal & Management System untuk **Himpunan Mahasiswa Teknik Inform
 
 ---
 
-## 🛠️ Teknologi & Stack
+## Teknologi & Stack
 
 - **Language**: PHP (Native)
 - **Database**: MySQL / MariaDB
@@ -41,7 +41,7 @@ Official Web Portal & Management System untuk **Himpunan Mahasiswa Teknik Inform
 
 ---
 
-## 💻 Cara Instalasi & Menginstal Secara Lokal
+## Cara Instalasi & Menginstal Secara Lokal
 
 ### Requirements
 - Web Server (Laragon / XAMPP / WAMP)
@@ -75,7 +75,7 @@ Official Web Portal & Management System untuk **Himpunan Mahasiswa Teknik Inform
 
 ---
 
-## 📁 Struktur Folder Project
+## Struktur Folder Project
 
 ```text
 himati_polhas/
@@ -96,7 +96,7 @@ himati_polhas/
 
 ---
 
-## 🤝 Kontribusi
+## Kontribusi
 
 Kontribusi selalu terbuka! Jika ingin menambahkan fitur atau memperbaiki issue, silakan buat *Pull Request* atau buka *Issue* baru.
 
