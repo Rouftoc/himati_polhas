@@ -102,6 +102,6 @@ Kontribusi selalu terbuka! Jika ingin menambahkan fitur atau memperbaiki issue, 
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
 Project ini dibuat untuk **HIMATI Politeknik Hasnur**. Lisensi terdistribusi di bawah [MIT License](LICENSE).
